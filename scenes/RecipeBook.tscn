@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://v6s77qofe7e2"]
+
+[ext_resource type="Script" uid="uid://d008104tnaphg" path="res://scripts/RecipeBook.gd" id="1_wf13x"]
+
+[node name="RecipeBook" type="Control" unique_id=213581393]
+propagate_maximum_size = true
+clip_contents = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wf13x")
+
+[node name="Background" type="Panel" parent="." unique_id=1043409401]
+clip_contents = true
+layout_mode = 1
+offset_left = 203.0
+offset_top = 107.0
+offset_right = 977.0
+offset_bottom = 598.0
+
+[node name="VBox" type="VBoxContainer" parent="Background" unique_id=1332064152]
+custom_minimum_size = Vector2(100, 100)
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="Background" unique_id=1326455072]
+propagate_maximum_size = true
+clip_contents = true
+layout_mode = 1
+offset_right = 771.0
+offset_bottom = 23.0
+text = "Recipe Book"
+horizontal_alignment = 1
+
+[node name="RecipeItemList" type="ItemList" parent="Background" unique_id=1605066829]
+custom_minimum_size = Vector2(100, 100)
+propagate_maximum_size = true
+layout_mode = 0
+offset_left = -2.0
+offset_top = 22.0
+offset_right = 772.0
+offset_bottom = 122.0
+
+[node name="CloseBtn" type="Button" parent="Background" unique_id=1766602995]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 123.0
+offset_right = 770.0
+offset_bottom = 154.0
+text = "Close Book"

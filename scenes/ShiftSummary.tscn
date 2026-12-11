@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://43ti4oceom3i"]
+
+[ext_resource type="Script" uid="uid://be1m1hc6itg7l" path="res://scripts/ShiftSummary.gd" id="1_squnw"]
+
+[node name="ShiftSummary" type="Control" unique_id=287703344]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_squnw")
+
+[node name="Background" type="Panel" parent="." unique_id=1507341341]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -166.0
+offset_right = 270.0
+offset_bottom = 154.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Background" unique_id=1087653574]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="Background" unique_id=1803161367]
+layout_mode = 0
+offset_right = 519.0
+offset_bottom = 23.0
+text = "\"Shift Complete\""
+horizontal_alignment = 1
+
+[node name="StatsLabel" type="Label" parent="Background" unique_id=1212088970]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 29.0
+offset_right = 521.0
+offset_bottom = 52.0
+text = "\"Clues Unlocked: 0 / 2\""
+horizontal_alignment = 1
+vertical_alignment = 3
+
+[node name="ActionBtn" type="Button" parent="Background" unique_id=333615548]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 114.0
+offset_right = 520.0
+offset_bottom = 145.0
+text = "\"Start Next Loop\""

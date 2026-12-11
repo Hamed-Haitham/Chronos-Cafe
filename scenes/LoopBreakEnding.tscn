@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cyl3vy5o0ju1j"]
+
+[ext_resource type="Script" uid="uid://bn5y58hn7dlg" path="res://scripts/LoopBreakEnding.gd" id="1_cukwd"]
+
+[node name="LoopBreakEnding" type="Control" unique_id=1776413111]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cukwd")
+
+[node name="Background" type="ColorRect" parent="." unique_id=888470062]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05882353, 0.07058824, 0.14117648, 1)
+
+[node name="FlashOverlay" type="ColorRect" parent="." unique_id=1020168008]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CenterBox" type="VBoxContainer" parent="." unique_id=1667502492]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="CenterBox" unique_id=1069794251]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "11:59 PM — THE LOOP IS BROKEN"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="CenterBox" unique_id=1330257054]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "The Clocktower Pendulum Moves Again"
+horizontal_alignment = 1
+
+[node name="StoryPanel" type="PanelContainer" parent="CenterBox" unique_id=372032014]
+custom_minimum_size = Vector2(860, 260)
+layout_mode = 2
+
+[node name="StoryText" type="RichTextLabel" parent="CenterBox/StoryPanel" unique_id=650470037]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="StatsLabel" type="Label" parent="CenterBox" unique_id=931704285]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="ButtonRow" type="HBoxContainer" parent="CenterBox" unique_id=348919800]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="PlayAgainBtn" type="Button" parent="CenterBox/ButtonRow" unique_id=1931231972]
+layout_mode = 2
+text = "New Timeline (Play Again)"
+
+[node name="MainMenuBtn" type="Button" parent="CenterBox/ButtonRow" unique_id=815282127]
+layout_mode = 2
+text = "Return to Main Menu"

@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://cp6ko1t031o5i"]
+
+[ext_resource type="Script" uid="uid://d3ei2d1q76mxc" path="res://scripts/ClueBoard.gd" id="1_k3aar"]
+
+[node name="ClueBoard" type="Control" unique_id=161866733]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = 6.0
+offset_right = -3.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k3aar")
+
+[node name="Background" type="Panel" parent="." unique_id=1614826715]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -4.0
+offset_right = -2.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainHBox" type="HBoxContainer" parent="." unique_id=1293102194]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="ClueListPanel" type="PanelContainer" parent="MainHBox" unique_id=2003853420]
+custom_minimum_size = Vector2(380, 0)
+layout_mode = 2
+
+[node name="LeftVBox" type="VBoxContainer" parent="MainHBox/ClueListPanel" unique_id=1236581474]
+layout_mode = 2
+
+[node name="ProgressLabel" type="Label" parent="MainHBox/ClueListPanel/LeftVBox" unique_id=657687609]
+layout_mode = 2
+text = "Clues Discovered: 0 / 11"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MainHBox/ClueListPanel/LeftVBox" unique_id=388566838]
+layout_mode = 2
+
+[node name="ClueListContainer" type="VBoxContainer" parent="MainHBox/ClueListPanel/LeftVBox/ScrollContainer" unique_id=214103370]
+layout_mode = 2
+
+[node name="InspectorPanel" type="PanelContainer" parent="MainHBox" unique_id=1431749104]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="InspectorVBox" type="VBoxContainer" parent="MainHBox/InspectorPanel" unique_id=616343754]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="InspectorTitle" type="Label" parent="MainHBox/InspectorPanel/InspectorVBox" unique_id=905559364]
+layout_mode = 2
+text = "Lore Inspector"
+
+[node name="InspectorStatus" type="Label" parent="MainHBox/InspectorPanel/InspectorVBox" unique_id=135657788]
+layout_mode = 2
+text = "UNLOCKED"
+
+[node name="InspectorBody" type="Label" parent="MainHBox/InspectorPanel/InspectorVBox" unique_id=1371787947]
+layout_mode = 2
+text = "Autowrap Mode: Word"
+
+[node name="CloseBtn" type="Button" parent="MainHBox/InspectorPanel/InspectorVBox" unique_id=1163525917]
+layout_mode = 2
+text = "Close Clue Board"

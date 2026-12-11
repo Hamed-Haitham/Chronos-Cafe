@@ -1,0 +1,272 @@
+[gd_scene format=3 uid="uid://kv3rqma0eye2"]
+
+[ext_resource type="Script" uid="uid://b7kma3klpot7o" path="res://scripts/CafeMain.gd" id="1_ewvfj"]
+[ext_resource type="Texture2D" uid="uid://c3ttg6kd2j5uw" path="res://assets/cafe_bg.png" id="2_0lupv"]
+[ext_resource type="AudioStream" uid="uid://jckuleqmfoey" path="res://assets/cafe_bgm.mp3" id="2_p7l6l"]
+[ext_resource type="AudioStream" uid="uid://dtokjss3wexb4" path="res://assets/pour_sfx.mp3" id="3_0lupv"]
+[ext_resource type="Texture2D" uid="uid://cqabyx05y6go0" path="res://assets/espresso.png" id="3_3u11v"]
+[ext_resource type="Texture2D" uid="uid://1ys6lmuw8kbj" path="res://assets/milk_icon.png" id="4_hbrv1"]
+[ext_resource type="AudioStream" uid="uid://d2yct6fywacd0" path="res://assets/serve_sfx.mp3" id="4_xgmaq"]
+[ext_resource type="AudioStream" uid="uid://cp6ldyg1g5h6i" path="res://assets/clue_sfx.mp3" id="5_580p0"]
+[ext_resource type="Texture2D" uid="uid://djg0b5y48hb3r" path="res://assets/mint_icon.png" id="5_hs46u"]
+[ext_resource type="Texture2D" uid="uid://dne8oldef7txk" path="res://assets/honey_icon.png" id="6_8jn30"]
+[ext_resource type="AudioStream" uid="uid://bmum2wgedqy1w" path="res://assets/rewind_sfx.mp3" id="6_gdqca"]
+
+[node name="CafeMain" type="Control" unique_id=908945003]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = -1.0
+offset_right = 4.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ewvfj")
+
+[node name="BackgroundArt" type="TextureRect" parent="." unique_id=763016026]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_0lupv")
+
+[node name="TimerLabel" type="Label" parent="." unique_id=473274800]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 34.0
+offset_right = 127.0
+offset_bottom = 57.0
+text = "Loop 1 - 05:00"
+
+[node name="CustomerPortrait" type="TextureRect" parent="." unique_id=1483794031]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 0
+offset_left = 661.0
+offset_top = 73.0
+offset_right = 1037.0
+offset_bottom = 384.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DrinkStation" type="VBoxContainer" parent="." unique_id=604611983]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.031000001
+anchor_bottom = 0.056
+offset_left = 15.0
+offset_top = 543.0
+offset_right = 1248.258
+offset_bottom = 679.512
+
+[node name="CupLabel" type="Label" parent="DrinkStation" unique_id=1875745069]
+layout_mode = 2
+text = "Cup: [Empty]"
+
+[node name="IngredientButtons" type="HBoxContainer" parent="DrinkStation" unique_id=755864793]
+layout_mode = 2
+
+[node name="EspressoBtn" type="Button" parent="DrinkStation/IngredientButtons" unique_id=227593921]
+layout_mode = 2
+theme_override_constants/icon_max_width = 64
+text = "Espresso"
+icon = ExtResource("3_3u11v")
+
+[node name="MilkBtn" type="Button" parent="DrinkStation/IngredientButtons" unique_id=785753408]
+layout_mode = 2
+theme_override_constants/icon_max_width = 64
+text = "Steamed Milk"
+icon = ExtResource("4_hbrv1")
+
+[node name="MintBtn" type="Button" parent="DrinkStation/IngredientButtons" unique_id=1357858420]
+layout_mode = 2
+theme_override_constants/icon_max_width = 64
+text = "Chronos Mint"
+icon = ExtResource("5_hs46u")
+
+[node name="HoneyBtn" type="Button" parent="DrinkStation/IngredientButtons" unique_id=1637098466]
+layout_mode = 2
+theme_override_constants/icon_max_width = 64
+text = "Starlight Honey"
+icon = ExtResource("6_8jn30")
+
+[node name="VoidBeanBtn" type="Button" parent="DrinkStation/IngredientButtons" unique_id=62562026]
+layout_mode = 2
+text = "VoidBean"
+
+[node name="SolarCitrusBtn" type="Button" parent="DrinkStation/IngredientButtons" unique_id=1245789720]
+layout_mode = 2
+text = "SolarCitrus"
+
+[node name="CupPreview" type="ColorRect" parent="DrinkStation/IngredientButtons" unique_id=740484088]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+color = Color(0.77290106, 0.80272335, 0.96451026, 1)
+
+[node name="ServeBtn" type="Button" parent="DrinkStation" unique_id=1462038794]
+layout_mode = 2
+text = "Serve Drink"
+
+[node name="ClearBtn" type="Button" parent="DrinkStation" unique_id=1315762475]
+layout_mode = 2
+text = "Dump Cup"
+
+[node name="DialogueBox" type="PanelContainer" parent="." unique_id=1040810182]
+layout_mode = 0
+offset_left = 268.0
+offset_top = 398.0
+offset_right = 1277.0
+offset_bottom = 552.0
+
+[node name="VBox" type="VBoxContainer" parent="DialogueBox" unique_id=1324587303]
+layout_mode = 2
+
+[node name="CustomerName" type="Label" parent="DialogueBox/VBox" unique_id=1276300876]
+layout_mode = 2
+text = "Customer"
+
+[node name="DialogueText" type="Label" parent="DialogueBox/VBox" unique_id=260171607]
+layout_mode = 2
+text = "..."
+autowrap_mode = 2
+
+[node name="NextCustomerBtn" type="Button" parent="DialogueBox/VBox" unique_id=1844128231]
+layout_mode = 2
+text = "Next Customer"
+
+[node name="OpenClueBoardBtn" type="Button" parent="." unique_id=486884184]
+layout_mode = 0
+offset_left = 1133.0
+offset_top = 79.0
+offset_right = 1224.0
+offset_bottom = 110.0
+text = "View Clues"
+
+[node name="OpenRecipeBookBtn" type="Button" parent="." unique_id=1645548595]
+layout_mode = 0
+offset_left = 1129.0
+offset_top = 109.0
+offset_right = 1232.0
+offset_bottom = 140.0
+text = "Recipe Book"
+
+[node name="BGMPlayer" type="AudioStreamPlayer" parent="." unique_id=400301330]
+stream = ExtResource("2_p7l6l")
+volume_db = -8.0
+autoplay = true
+
+[node name="PourSFX" type="AudioStreamPlayer" parent="." unique_id=473110376]
+stream = ExtResource("3_0lupv")
+
+[node name="ServeSFX" type="AudioStreamPlayer" parent="." unique_id=1404231439]
+stream = ExtResource("4_xgmaq")
+
+[node name="ClueSFX" type="AudioStreamPlayer" parent="." unique_id=1756543269]
+stream = ExtResource("5_580p0")
+
+[node name="RewindSFX" type="AudioStreamPlayer" parent="." unique_id=1908712444]
+stream = ExtResource("6_gdqca")
+
+[node name="MenuBtn" type="Button" parent="." unique_id=1841554376]
+layout_mode = 0
+offset_left = 1151.0
+offset_top = 47.0
+offset_right = 1204.0
+offset_bottom = 78.0
+text = "Menu"
+
+[node name="CellarLockPanel" type="PanelContainer" parent="." unique_id=8539918]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="CellarLockPanel" unique_id=743480351]
+layout_mode = 2
+
+[node name="LockHeader" type="Label" parent="CellarLockPanel/VBox" unique_id=619490955]
+layout_mode = 2
+text = "CELLAR VAULT — ENTER CODE"
+
+[node name="CodeDisplay" type="Label" parent="CellarLockPanel/VBox" unique_id=571022201]
+layout_mode = 2
+text = "_ _ _"
+
+[node name="KeypadGrid" type="GridContainer" parent="CellarLockPanel/VBox" unique_id=2005324261]
+layout_mode = 2
+columns = 3
+
+[node name="Btn1" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=1043240083]
+layout_mode = 2
+text = "1"
+
+[node name="Btn2" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=1490312666]
+layout_mode = 2
+text = "2"
+
+[node name="Btn3" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=543910575]
+layout_mode = 2
+text = "3"
+
+[node name="Btn4" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=1954844135]
+layout_mode = 2
+text = "4"
+
+[node name="Btn5" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=1889670854]
+layout_mode = 2
+text = "5"
+
+[node name="Btn6" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=1936287919]
+layout_mode = 2
+text = "6"
+
+[node name="Btn7" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=1621513991]
+layout_mode = 2
+text = "7"
+
+[node name="Btn8" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=709642801]
+layout_mode = 2
+text = "8"
+
+[node name="Btn9" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=2070771931]
+layout_mode = 2
+text = "9"
+
+[node name="Btn0" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=2079717210]
+layout_mode = 2
+text = "0"
+
+[node name="BtnClear" type="Button" parent="CellarLockPanel/VBox/KeypadGrid" unique_id=1675612970]
+layout_mode = 2
+text = "Clear"
+
+[node name="ChimeRow" type="HBoxContainer" parent="CellarLockPanel/VBox" unique_id=708340148]
+layout_mode = 2
+
+[node name="HighChimeBtn" type="Button" parent="CellarLockPanel/VBox/ChimeRow" unique_id=1251210980]
+layout_mode = 2
+text = "High Chime"
+
+[node name="LowChimeBtn" type="Button" parent="CellarLockPanel/VBox/ChimeRow" unique_id=1717678573]
+layout_mode = 2
+text = "Low Chime
+"
+
+[node name="FeedbackLabel" type="Label" parent="CellarLockPanel/VBox" unique_id=1020157591]
+layout_mode = 2
+
+[node name="CancelBtn" type="Button" parent="CellarLockPanel/VBox" unique_id=820081706]
+layout_mode = 2
+text = "Step Back to Counter"

@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://bx7mwr2us66ld"]
+
+[ext_resource type="Script" uid="uid://bfuftx1h04dy0" path="res://scripts/PauseMenu.gd" id="1_jvnd5"]
+
+[node name="PauseMenu" type="Control" unique_id=782847663]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jvnd5")
+
+[node name="Background" type="Panel" parent="." unique_id=2001366639]
+custom_minimum_size = Vector2(460, 360)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainButtons" type="VBoxContainer" parent="Background" unique_id=2033766084]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="Background/MainButtons" unique_id=494056773]
+layout_mode = 2
+text = "Game Menu"
+horizontal_alignment = 1
+
+[node name="ResumeBtn" type="Button" parent="Background/MainButtons" unique_id=901502886]
+layout_mode = 2
+text = "Resume Shift"
+
+[node name="SaveBtn" type="Button" parent="Background/MainButtons" unique_id=489681835]
+layout_mode = 2
+text = "Save Game"
+
+[node name="LoadBtn" type="Button" parent="Background/MainButtons" unique_id=74767856]
+layout_mode = 2
+text = "Load Game"
+
+[node name="SettingsBtn" type="Button" parent="Background/MainButtons" unique_id=474941567]
+layout_mode = 2
+text = "Settings"
+
+[node name="MainMenuBtn" type="Button" parent="Background/MainButtons" unique_id=785406885]
+layout_mode = 2
+text = "Return to Main Screen"
+
+[node name="SettingsPanel" type="VBoxContainer" parent="Background" unique_id=453922582]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SettingsTitle" type="Label" parent="Background/SettingsPanel" unique_id=822406499]
+layout_mode = 2
+text = "Settings"
+
+[node name="MuteBtn" type="Button" parent="Background/SettingsPanel" unique_id=1890958890]
+layout_mode = 2
+text = "Mute Audio: OFF"
+
+[node name="BackBtn" type="Button" parent="Background/SettingsPanel" unique_id=199145778]
+layout_mode = 2
+text = "Back to Menu"
